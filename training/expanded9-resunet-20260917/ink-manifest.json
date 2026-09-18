@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "dataset_id": "scrollprize-ink9um-native-lowres-v1",
+  "render_policy": {
+    "rendered_slices": 17,
+    "training_slices": 16,
+    "training_source_indices": [16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1],
+    "training_offsets_lowres_voxels": [-8, 7],
+    "scale_pixels_per_selected_volume_voxel": 1.0,
+    "accumulation": "none",
+    "normal_flip": false,
+    "raw_z_reversed_for_training": true,
+    "reason": "An interior-tile audit measured correlation 0.909 with the published stack only after Z reversal (0.004 direct). Map raw indices 16..1 to canonical offsets -8..+7, matching the reproduction model's historical even-depth selection."
+  },
+  "sources": {
+    "pherc0139_2p399": {
+      "volume_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+      "volume_group": 2,
+      "slice_step_level0_voxels": 4,
+      "effective_voxel_um": 9.596,
+      "mesh_scan_token": "20260102150214-2.399um"
+    },
+    "pherc0139_9p362": {
+      "volume_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr",
+      "volume_group": 0,
+      "slice_step_level0_voxels": 1,
+      "effective_voxel_um": 9.362,
+      "mesh_scan_token": "20250728140407-9.362um"
+    },
+    "pherc0814_2p399": {
+      "volume_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0814/volumes/20260309142202-2.399um-0.2m-78keV-masked.zarr",
+      "volume_group": 2,
+      "slice_step_level0_voxels": 4,
+      "effective_voxel_um": 9.596,
+      "mesh_scan_token": "20260309142202-2.399um"
+    },
+    "pherc1667_2p399": {
+      "volume_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+      "volume_group": 2,
+      "slice_step_level0_voxels": 4,
+      "effective_voxel_um": 9.596,
+      "mesh_scan_token": "20251217075048-2.399um"
+    },
+    "phercparis4_2p400": {
+      "volume_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/volumes/20260411134726-2.400um-0.2m-78keV-masked.zarr",
+      "volume_group": 2,
+      "slice_step_level0_voxels": 4,
+      "effective_voxel_um": 9.6,
+      "mesh_scan_token": "20260411134726-2.4um"
+    }
+  },
+  "segments": [
+    {
+      "id": "pherc0139-w016",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHerc0139",
+      "public_segment": "20250108000004-w029_2025010827",
+      "mesh": "20250108000004-on-20260102150214-2.399um.tifxyz",
+      "source": "pherc0139_2p399"
+    },
+    {
+      "id": "pherc0139-w017",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHerc0139",
+      "public_segment": "20250108000005-w030_2025010818",
+      "mesh": "20250108000005-on-20260102150214-2.399um.tifxyz",
+      "source": "pherc0139_2p399"
+    },
+    {
+      "id": "pherc0139-w028",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHerc0139",
+      "public_segment": "20260115000000-w044_2026011522",
+      "mesh": "20260115000000-on-20260102150214-2.399um.tifxyz",
+      "source": "pherc0139_2p399"
+    },
+    {
+      "id": "pherc0139-w029",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHerc0139",
+      "public_segment": "20260126000000-w045_2026012619",
+      "mesh": "20260126000000-on-20260102150214-2.399um.tifxyz",
+      "source": "pherc0139_2p399"
+    },
+    {
+      "id": "pherc0139-w035",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHerc0139",
+      "public_segment": "20260317000000-w035_2026031718",
+      "mesh": "20260317000000-on-20260102150214-2.399um.tifxyz",
+      "source": "pherc0139_2p399"
+    },
+    {
+      "id": "pherc0139-w039",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHerc0139",
+      "public_segment": "20260302000000-w039_2026030210",
+      "mesh": "20260302000000-on-20260102150214-2.399um.tifxyz",
+      "source": "pherc0139_2p399"
+    },
+    {
+      "id": "pherc0139-w040",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHerc0139",
+      "public_segment": "20250831000000-w040_2025083102",
+      "mesh": "20250831000000-on-20260102150214-2.399um.tifxyz",
+      "source": "pherc0139_2p399"
+    },
+    {
+      "id": "pherc0139-w041",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHerc0139",
+      "public_segment": "20260108000000-w041_2026010816",
+      "mesh": "20260108000000-on-20260102150214-2.399um.tifxyz",
+      "source": "pherc0139_2p399"
+    },
+    {
+      "id": "pherc0139-w043",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHerc0139",
+      "public_segment": "20260112000000-w043_2026011217",
+      "mesh": "20260112000000-on-20260102150214-2.399um.tifxyz",
+      "source": "pherc0139_2p399"
+    },
+    {
+      "id": "pherc0814-46527",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHerc0814",
+      "public_segment": "20260226000000-46527_2um_try2",
+      "mesh": "20260226000000-on-20260309142202-2.399um.tifxyz",
+      "source": "pherc0814_2p399"
+    },
+    {
+      "id": "pherc1667-w013",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHerc1667",
+      "public_segment": "20240304141531-w013_20240304141531_flatboi",
+      "mesh": "20240304141531-on-20251217075048-2.399um.tifxyz",
+      "source": "pherc1667_2p399"
+    },
+    {
+      "id": "pherc1667-w018",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHerc1667",
+      "public_segment": "20240304144031-w018_20240304144031_flatboi",
+      "mesh": "20240304144031-on-20251217075048-2.399um.tifxyz",
+      "source": "pherc1667_2p399"
+    },
+    {
+      "id": "pherc1667-w023",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHerc1667",
+      "public_segment": "20240304161941-w023_20240304161941_flatboi",
+      "mesh": "20240304161941-on-20251217075048-2.399um.tifxyz",
+      "source": "pherc1667_2p399"
+    },
+    {
+      "id": "pherc1667-w028",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHerc1667",
+      "public_segment": "20251208130119-w028_20251208130119156_flatboi",
+      "mesh": "20251208130119-on-20251217075048-2.399um.tifxyz",
+      "source": "pherc1667_2p399"
+    },
+    {
+      "id": "pherc1667-w029",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHerc1667",
+      "public_segment": "20251212185248-w029_20251212185248662_flatboi",
+      "mesh": "20251212185248-on-20251217075048-2.399um.tifxyz",
+      "source": "pherc1667_2p399"
+    },
+    {
+      "id": "pherc1667-w031",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHerc1667",
+      "public_segment": "20251223230000-w031_2025122323_flatboi",
+      "mesh": "20251223230000-on-20251217075048-2.399um.tifxyz",
+      "source": "pherc1667_2p399"
+    },
+    {
+      "id": "phercparis4-w00",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHercParis4",
+      "public_segment": "20231016151002",
+      "mesh": "20231016151002-on-20260411134726-2.4um.tifxyz",
+      "source": "phercparis4_2p400"
+    },
+    {
+      "id": "phercparis4-w01",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHercParis4",
+      "public_segment": "20230702185753",
+      "mesh": "20230702185753-on-20260411134726-2.4um.tifxyz",
+      "source": "phercparis4_2p400"
+    },
+    {
+      "id": "phercparis4-w02",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHercParis4",
+      "public_segment": "20231031143852",
+      "mesh": "20231031143852-on-20260411134726-2.4um.tifxyz",
+      "source": "phercparis4_2p400"
+    },
+    {
+      "id": "phercparis4-w03",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHercParis4",
+      "public_segment": "20231106155351",
+      "mesh": "20231106155351-on-20260411134726-2.4um.tifxyz",
+      "source": "phercparis4_2p400"
+    },
+    {
+      "id": "phercparis4-w05",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHercParis4",
+      "public_segment": "20231012184424",
+      "mesh": "20231012184424-on-20260411134726-2.4um.tifxyz",
+      "source": "phercparis4_2p400"
+    },
+    {
+      "id": "phercparis4-w06",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHercParis4",
+      "public_segment": "20231210121321",
+      "mesh": "20231210121321-on-20260411134726-2.4um.tifxyz",
+      "source": "phercparis4_2p400"
+    },
+    {
+      "id": "phercparis4-w07",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHercParis4",
+      "public_segment": "20231007101619",
+      "mesh": "20231007101619-on-20260411134726-2.4um.tifxyz",
+      "source": "phercparis4_2p400"
+    },
+    {
+      "id": "phercparis4-w09",
+      "label_collection": "aligned-scrollprizeorg-21slices",
+      "public_scroll": "PHercParis4",
+      "public_segment": "20230929220926",
+      "mesh": "20230929220926-on-20260411134726-2.4um.tifxyz",
+      "source": "phercparis4_2p400"
+    },
+    {
+      "id": "w035",
+      "label_collection": "native9-scrollprizeorg-21slices",
+      "public_scroll": "PHerc0139",
+      "public_segment": "20260317000000-w035_2026031718",
+      "mesh": "20260317000000-on-20250728140407-9.362um.tifxyz",
+      "source": "pherc0139_9p362"
+    },
+    {
+      "id": "w039",
+      "label_collection": "native9-scrollprizeorg-21slices",
+      "public_scroll": "PHerc0139",
+      "public_segment": "20260302000000-w039_2026030210",
+      "mesh": "20260302000000-on-20250728140407-9.362um.tifxyz",
+      "source": "pherc0139_9p362"
+    },
+    {
+      "id": "w040",
+      "label_collection": "native9-scrollprizeorg-21slices",
+      "public_scroll": "PHerc0139",
+      "public_segment": "20250831000000-w040_2025083102",
+      "mesh": "20250831000000-on-20250728140407-9.362um.tifxyz",
+      "source": "pherc0139_9p362"
+    },
+    {
+      "id": "w041",
+      "label_collection": "native9-scrollprizeorg-21slices",
+      "public_scroll": "PHerc0139",
+      "public_segment": "20260108000000-w041_2026010816",
+      "mesh": "20260108000000-on-20250728140407-9.362um.tifxyz",
+      "source": "pherc0139_9p362"
+    },
+    {
+      "id": "w044",
+      "label_collection": "native9-scrollprizeorg-21slices",
+      "public_scroll": "PHerc0139",
+      "public_segment": "20260115000000-w044_2026011522",
+      "mesh": "20260115000000-on-20250728140407-9.362um.tifxyz",
+      "source": "pherc0139_9p362"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+*.safetensors
+*.pt
+*.npy
+*.npz
+prepared/
+downloads/
+hf-cache/
+wandb/
